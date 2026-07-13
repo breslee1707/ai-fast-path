@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Model cache / downloaded weights
+models/
+.cache/
+*.gguf
+*.bin
+*.safetensors
+
+# HF cache khi chạy trong repo
+.hf_cache/
+
+# OS
+Thumbs.db
+.DS_Store
