@@ -1,3 +1,8 @@
+# Secrets — KHÔNG BAO GIỜ commit API key
+.env
+.env.local
+*.key
+
 # Python
 .venv/
 __pycache__/
