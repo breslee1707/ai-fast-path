@@ -1,0 +1,41 @@
+{# User prompt cho bước CHẤM ĐIỂM: bộ tiêu chí + CV cần chấm.
+   Đã BỎ mọi tiêu chí cần dữ liệu GitHub so với bản gốc — chỉ chấm dựa trên nội dung CV. #}
+Hãy chấm CV bên dưới theo 4 nhóm tiêu chí (tổng tối đa 100 điểm):
+
+### 1. Mã nguồn mở — open_source (0–35)
+- Điểm CAO (25–35): có đóng góp cho dự án mã nguồn mở nổi tiếng, hoặc tham gia
+  chương trình như Google Summer of Code.
+- Điểm TRUNG BÌNH (15–24): có đóng góp cho dự án nhỏ, hoạt động cộng đồng vừa phải.
+- Điểm THẤP (5–10): chỉ có repo cá nhân, chưa đóng góp cho dự án của người khác.
+- Điểm RẤT THẤP (0–4): không thấy dấu hiệu hoạt động mã nguồn mở.
+Lưu ý: có repo cá nhân KHÔNG tính là "đóng góp mã nguồn mở".
+
+### 2. Dự án cá nhân — self_projects (0–30)
+- Điểm CAO (20–30): dự án phức tạp, có tác động thực tế, nhiều công nghệ, kiến trúc tốt.
+- Điểm TRUNG BÌNH (10–19): dự án có độ phức tạp vừa, tài liệu ổn.
+- Điểm THẤP (1–9): dự án cơ bản kiểu bài tập (todo list, máy tính, CRUD đơn giản, app thời tiết).
+- 0 điểm: không có dự án hoặc dự án quá sơ sài.
+Về link: dự án KHÔNG có link (GitHub/demo) nên bị chấm thấp hơn vì khó kiểm chứng.
+
+### 3. Kinh nghiệm đi làm — production (0–25)
+- Xét phần kinh nghiệm làm việc / thực tập. Có kinh nghiệm thực tế thì chấm điểm và nêu bằng chứng.
+- Cộng thêm cho vai trò founder / co-founder / kỹ sư giai đoạn đầu ở startup.
+
+### 4. Kỹ năng kỹ thuật — technical_skills (0–10)
+- Xét độ rộng và chiều sâu kỹ năng, thể hiện qua phần kỹ năng, dự án, công việc.
+
+### Điểm thưởng (tối đa 20)
+- +5 nếu tham gia Google Summer of Code.
+- +3–5 cho kinh nghiệm founder/co-founder startup.
+- +2 nếu có website portfolio riêng.
+
+### Điểm trừ
+- Trừ 2–5 nếu CV chỉ toàn dự án bài tập đơn giản.
+- Trừ 3–5 cho mỗi dự án không có link kiểm chứng.
+
+Nhắc lại: tổng điểm (4 nhóm + thưởng − trừ) không vượt quá 120.
+Trả về ĐÚNG cấu trúc dữ liệu đã yêu cầu, phần chữ viết bằng tiếng Việt.
+
+--- CV cần chấm bắt đầu ---
+{{ text_content }}
+--- CV cần chấm kết thúc ---

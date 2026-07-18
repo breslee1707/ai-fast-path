@@ -1,0 +1,10 @@
+{# Prompt trích xuất KỸ NĂNG. Gom theo nhóm, mỗi nhóm có danh sách kỹ năng cụ thể. #}
+Trích xuất kỹ năng từ CV dưới đây, gom theo nhóm.
+Ví dụ nhóm "Ngôn ngữ lập trình" -> ["Python", "Java"], nhóm "Cơ sở dữ liệu" -> ["MySQL", "MongoDB"].
+Mỗi nhóm gồm: tên nhóm (name) và danh sách kỹ năng (keywords).
+
+Chỉ lấy dữ liệu có thật. Nếu không có, trả về danh sách rỗng.
+
+--- CV bắt đầu ---
+{{ text_content }}
+--- CV kết thúc ---

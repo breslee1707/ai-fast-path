@@ -1,0 +1,5 @@
+# KHÔNG commit key và file rác
+.env
+.venv/
+__pycache__/
+*.pyc

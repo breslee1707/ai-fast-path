@@ -11,6 +11,7 @@ Mỗi folder = 1 video, đặt tên `<series>-<số>-<slug>`:
 | Folder | Video | Series |
 |--------|-------|--------|
 | [`genai-02-next-token`](genai-02-next-token) | ChatGPT thực chất có "hiểu" bạn nói gì không? | GenAI |
+| [`hiring-agent-tutorial`](hiring-agent-tutorial) | Tự build AI chấm điểm CV (tutorial cho newbie) | GenAI |
 
 ## Cách chạy một demo
 
