@@ -1,0 +1,5 @@
+Cung model + data | 180 vong lap
+LR=0.0005  | loss cuoi = 26.906352
+LR=0.05    | loss cuoi = 0.008532
+LR=0.95    | PHAN KY | dung o vong 18 | loss > 1e8
+Da luu: loss_curves.png, trajectories.png
