@@ -25,6 +25,7 @@ repo; chỉ vào đúng folder của thứ bạn muốn học là đủ.
 | Folder | Bạn học được gì | Cần key? |
 |--------|-----------------|----------|
 | [`hiring-agent-tutorial`](hiring-agent-tutorial) | Tự build "AI chấm điểm CV": đọc PDF → trích xuất thông tin có cấu trúc → LLM chấm điểm theo tiêu chí, kèm bằng chứng | Gemini (miễn phí) |
+| [`claude-code-agent-skill-pattern`](claude-code-agent-skill-pattern) | Kiến trúc **Command → Agent → Skill** của Claude Code: agent bị giới hạn tool nghiêm ngặt, phải gọi đúng skill mới lấy được dữ liệu — copy `.claude/` là dùng được, demo bằng thẻ thời tiết Hà Nội/TP.HCM/Đà Nẵng | Không cần |
 
 > Danh sách sẽ dài thêm — theo dõi repo để nhận project mới.
 
